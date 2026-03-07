@@ -1,0 +1,3 @@
+parallel programming is powerful
+threads allow faster execution
+this project analyzes text using multiple threads
